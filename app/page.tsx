@@ -131,7 +131,22 @@ export default function Home() {
                 <T ar="بطاطين الشتا" en="Winter blankets" />
               </p>
               <h2 id="winter-title">
-                <T ar="الدفا مش رفاهية" en="Warmth is not a luxury" />
+                <T
+                  ar={
+                    <>
+                      أمانة في السعر،
+                      <br />
+                      ودفا في الشتا
+                    </>
+                  }
+                  en={
+                    <>
+                      Honest prices,
+                      <br />
+                      warm winters
+                    </>
+                  }
+                />
               </h2>
               <p className="lead">
                 <T

@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     "إكرامي سعودي (eksaudi): بطاطين الشتا وملابس وأحذية من القاهرة من أكتر من 27 سنة. اشتري بطاطين ووزّعها على اللي محتاجها، بنوصّل لكل مصر. Winter blankets, clothes and shoes from Cairo; buy blankets to give to people in need, delivered across Egypt.",
   icons: { icon: "/favicon.svg" },
   openGraph: {
-    title: `${site.nameAr} | الدفا مش رفاهية`,
+    title: `${site.nameAr} | أمانة في السعر، ودفا في الشتا`,
     description: "بطاطين الشتا بأمانة، ووصّلها لكل اللي محتاج دفا. بطاطين · ملابس · أحذية",
     url: site.url,
     type: "website",
