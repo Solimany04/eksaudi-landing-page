@@ -134,16 +134,16 @@ export default function Home() {
                 <T
                   ar={
                     <>
-                      الأمانة علينا،
+                      الدفا عليك،
                       <br />
-                      والدفا عليك
+                      والأمانة علينا
                     </>
                   }
                   en={
                     <>
-                      We bring the honesty,
+                      You bring the warmth,
                       <br />
-                      you bring the warmth
+                      we bring the honesty
                     </>
                   }
                 />
