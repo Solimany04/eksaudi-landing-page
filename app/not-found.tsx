@@ -8,12 +8,12 @@ export default function NotFound() {
     <>
       <PageTitle ar="الصفحة غير موجودة | إكرامي سعودي" en="Page not found | Ekrami Saudi" />
       <Header showWhatsApp={false} />
-      <main className="wrap legal">
-        <h1>
+      <main className="wrap max-w-[720px] pt-8 pb-6">
+        <h1 className="mb-4 text-legal font-bold text-heading">
           <T ar="الصفحة غير موجودة" en="Page not found" />
         </h1>
         <p>
-          <Link href="/">
+          <Link className="text-heading underline" href="/">
             <T ar="الرجوع للرئيسية" en="Back to the home page" />
           </Link>
         </p>
