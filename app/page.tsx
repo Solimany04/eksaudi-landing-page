@@ -82,7 +82,7 @@ export default function Home() {
             </div>
             <ul className="facts">
               <li>
-                <strong className="ltr">27+</strong>
+                <strong>27+</strong>
                 <T ar="سنة في القاهرة" en="years in Cairo" />
               </li>
               <li>
