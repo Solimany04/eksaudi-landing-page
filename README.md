@@ -1,7 +1,7 @@
 # eksaudi.com
 
 Website of **إكرامي سعودي (Ekrami Saudi) — eksaudi**: بطاطين · ملابس · أحذية, Cairo.
-Built with Next.js (App Router) and TypeScript 7, exported as a static site and hosted on Cloudflare Pages (project `eksaudi`).
+Built with Next.js (App Router) and TypeScript 7, exported as a static site (`out/`) and served by Cloudflare Workers static assets (`wrangler.jsonc`).
 
 ## Run
 
@@ -9,10 +9,12 @@ Built with Next.js (App Router) and TypeScript 7, exported as a static site and 
 npm install
 npm run dev        # http://localhost:3000
 npm run build      # type-check (tsc 7) + static export to ./out
-npm run deploy     # build + upload ./out to Cloudflare Pages
+npm run deploy     # build + upload ./out to Cloudflare Workers (wrangler.jsonc)
 ```
 
 The first deploy on a new computer needs `npx wrangler login` once.
+
+Cloudflare Git builds (Workers): build command `npm run build`, deploy command `npx wrangler deploy`.
 
 ## Where things are
 

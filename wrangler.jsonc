@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers: serve the static export in ./out (built by `npm run build`).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "eksaudi-landing-page",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
