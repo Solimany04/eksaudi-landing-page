@@ -1,0 +1,12 @@
+import type { MetadataRoute } from "next";
+import { site } from "@/lib/site";
+
+export const dynamic = "force-static";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  return ["", "/privacy", "/terms"].map((path) => ({
+    url: `${site.url}${path || "/"}`,
+    changeFrequency: path ? "yearly" : "weekly",
+    priority: path ? 0.3 : 1,
+  }));
+}
